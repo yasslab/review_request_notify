@@ -25,3 +25,10 @@ jobs:
         with:
           channel-id: 'sandbox'
           SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+
+      # fork からの PR と同じく、トークンが空でもジョブを失敗にしないことを確かめる
+      - name: 🧪 Notify Review without token
+        uses: ./
+        with:
+          channel-id: 'sandbox'
+          SLACK_BOT_TOKEN: ''

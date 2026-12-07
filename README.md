@@ -55,7 +55,7 @@ Slack アプリのボットトークンで、`chat:write` のスコープが要�
 
 - GitHub ユーザー名 → Slack ユーザー名の変換は [`yasslab.jp/members.json`](https://yasslab.jp/members.json) を参照します
 - 名簿に無いユーザーは、GitHub のユーザー名をそのまま使います
-- **fork からの PR では通知されません。** secrets が渡らないため、ジョブが失敗します
+- **fork からの PR では通知されません。** secrets が渡らないため、送信を飛ばして warning を残します（ジョブは失敗にしません）
 
 <br>
 

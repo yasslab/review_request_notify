@@ -125,7 +125,7 @@ runs:
     - name: 🔔 Review Request Notify
       if: inputs.SLACK_BOT_TOKEN != ''
       # Slack のトークンを渡す第三者の action なので、tag ではなく SHA で固定する（tag は後から付け替えられる）
-      uses: slackapi/slack-github-action@dcb1066f776dd043e64d0e8ba94ca15cc7e1875d # v4.0.0
+      uses: slackapi/slack-github-action@0bc3581177d9a0f8d555e07689384b376528e8fa # v4.1.0
       # cf. https://github.com/slackapi/slack-github-action
       id: slack
       with:
